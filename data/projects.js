@@ -1,182 +1,111 @@
-﻿// All portfolio content lives here. Edit text freely; paths are relative to index.html.
-// group: 'long' | 'reel' | 'film'   ·   format: 'wide' (16:9) | 'tall' (9:16)
-// cat: filter on the work section ('brand' | 'creator' | 'interview' | 'personal')
-// Each id needs assets/posters/<id>.jpg, assets/previews/<id>.mp4 and assets/video/<id>.mp4
+// All portfolio content lives here. Edit text freely.
+// Each project id needs assets/posters/<id>.jpg and assets/video/<id>.mp4. format: 'tall' (9:16) or 'wide' (16:9).
+// Order on the page: hero (one video), then best, recent, earlier.
 window.PORTFOLIO = {
   name: 'Raj Kahar',
   email: 'rraj68711@gmail.com',
-  timezone: 'Asia/Kathmandu',
-  city: 'Nepalgunj',
   socials: [
-    { label: 'Instagram', handle: '@exwhyzed77', url: 'https://www.instagram.com/exwhyzed77/' },
     { label: 'WhatsApp', handle: '+977 976 202 6802', url: 'https://wa.me/9779762026802' },
-    { label: 'TikTok', handle: '@lowkeeyyy_69', url: 'https://www.tiktok.com/@lowkeeyyy_69' }
+    { label: 'Instagram', handle: '@exwhyzed77', url: 'https://www.instagram.com/exwhyzed77/' }
   ],
-  stats: [
-    { n: '200', suffix: 'K', plus: true, label: 'TikTok views on one All Star Jewellery reel' },
-    { n: '25', plus: true, label: 'videos delivered' },
-    { n: '9', label: 'clients in Nepal and the USA' },
-    { n: '1', plus: true, label: 'year editing full time' }
+  facts: [
+    { n: '100+', label: 'videos delivered' },
+    { n: '20+', label: 'brands in Nepal & the USA' },
+    { n: '3x', label: 'faster turnaround' }
   ],
-  clients: [
-    { name: 'Seenmatic', note: 'Agency · Nepal' },
-    { name: 'All Star Jewellery', note: 'Gold & jewellery' },
-    { name: 'The No Skip Show', note: 'Music interviews · USA' },
-    { name: 'Rodhi Sources', note: 'Import agent · Kathmandu' },
-    { name: 'Expert Service Hub', note: 'Destination events' },
-    { name: 'XSIS Media', note: 'Political marketing' },
-    { name: 'Vibes Advisory', note: 'Language institute · Butwal' },
-    { name: 'President Group', note: 'Hospitality' },
-    { name: 'Yuwaz', note: 'Business content' }
-  ],
-  // the work section shows the featured interview (+ its short), then the top 3 per niche, in this order.
-  // Projects not listed here (and not featured) stay in the data but are not shown.
-  featuredShort: 'mudwhale-short',
-  categories: [
-    { title: 'Jewellery & retail', note: 'Product-first reels for a gold shop: price cards, running totals and a grade that makes the gold glow. The series I edit for them has a reel past 200K views on TikTok.', ids: ['asj-part3', 'asj-tihar', 'seenmatic-wedding'] },
-    { title: 'Brand ads', note: 'Ads for services and institutes, with on-brand cards, B-roll and a clear call to action.', ids: ['vibes', 'esh-ad', 'rodhi-winter'] },
-    { title: 'Explainers & talking heads', note: 'One person, one idea: graphics and captions that make a talk easy to follow with the sound off.', ids: ['yuwaz', 'asj-part1', 'asj-part2'] },
-    { title: 'Festival greetings', note: 'Tihar and Dashain greetings that feel warm, not like a template.', ids: ['president-tihar', 'rodhi-tika', 'seenmatic-dashain'] },
-    { title: 'Film, sound & motion', note: 'Personal pieces where I push rhythm, sound design and animation.', ids: ['supra', 'drift-sfx', 'motion-explainer'], wide: true }
-  ],
-  // motion-graphics moments cut from delivered videos (assets/mg/<id>.mp4 + .jpg, silent loops); src = the full video on the page
-  motion: [
-    { id: 'tiktok-profile', src: 'asj-part1', at: 27.6, title: 'TikTok profile screen', from: 'All Star Jewellery' },
-    { id: 'comments', src: 'asj-part1', at: 20.4, title: 'Viewer comment pop-ups', from: 'All Star Jewellery' },
-    { id: 'profit-bars', src: 'asj-part3', at: 34.4, title: 'Profit comparison bars', from: 'All Star Jewellery' },
-    { id: 'elec-social', title: 'Social platforms build', from: 'XSIS Media election ad' },
-    { id: 'elec-wall', title: 'Social post wall', from: 'XSIS Media election ad' },
-    { id: 'elec-work', title: '“Your work” photo cards', from: 'XSIS Media election ad' },
-    { id: 'supply-chain', src: 'yuwaz', at: 6.0, title: 'Supply-chain cards', from: 'Yuwaz' },
-    { id: 'running-total', src: 'seenmatic-wedding', at: 27.6, title: 'Running total card', from: 'All Star Jewellery' }
-  ],
-  // illustrated scenes animated for the All Star Jewellery series (assets/anim/<id>.mp4 + .jpg, silent loops)
-  animations: [
-    { id: 'honest-shop', title: 'The honest shop', explains: 'A clear bill: gold, making charge and tax each on their own line. The customer reads it, smiles, and the hearts follow.' },
-    { id: 'scam-shop', title: 'The scam shop', explains: 'The other side: hidden charges. The owner counts the cash while the customers are left with question marks.' },
-    { id: 'sarkar', title: 'Who gets the blame', explains: 'The system, not the shop: an official enjoys his grapes while the complaints pile up beside him.' }
-  ],
+  clients: ['Ace Banquet', 'President Group', 'Himashree Jewellers', 'Grande Developers', 'Treebones Resort', 'Yes Sir Vehicle Rental', 'Elvia Care', 'Abhira Beauty Studio', 'All Star Jewellery', 'The No Skip Show', 'Expert Service Hub', 'Vibes Advisory'],
+
+  hero: 'aakriti',
+  best: ['ace1', 'abhira1', 'mgj1', 'kinam39', 'kinam31', 'pres2-7', 'treebones', 'ace3'],
+  recent: ['abhira2', 'elvia1', 'kinam37', 'kinam33', 'kinam32', 'pres2-5', 'ace2', 'mgj2'],
+  earlier: ['no-skip-show', 'mudwhale-short', 'asj-part3', 'seenmatic-wedding', 'asj-tihar', 'asj-part1', 'yuwaz', 'vibes', 'esh-ad', 'president-tihar'],
+
   projects: [
-    {
-      id: 'no-skip-show', featured: true, group: 'long', cat: 'interview', format: 'wide', duration: '0:59',
-      excerpt: 'First minute of the 10-minute episode',
-      client: 'The No Skip Show · USA', title: 'Mud Whale, backstage',
-      role: 'Edit · Captions · Lower thirds · Sound',
-      summary: 'A ten-minute backstage interview with Cleveland band Mud Whale, cut together with their live set. Tight pacing for a loose, crowded conversation, word-timed captions, branded lower thirds and performance inserts placed on the beat.'
-    },
-    {
-      id: 'asj-part3', group: 'reel', cat: 'brand', format: 'tall', duration: '1:12',
-      client: 'All Star Jewellery · Seenmatic', title: 'Is your jeweller cheating you?',
-      role: 'Edit · Motion graphics · Captions · Sound design',
-      summary: 'Part 3 of a myth-busting series. The hook plays in black and white with typed verdicts, colour returns with a light leak, and price and checklist cards explain every claim.'
-    },
-    {
-      id: 'asj-tihar', group: 'reel', cat: 'brand', format: 'tall', duration: '1:02',
-      client: 'All Star Jewellery · Seenmatic', title: 'Tihar gifts for every budget',
-      role: 'Edit · Budget cards · Captions · Colour',
-      summary: 'A festival gift guide split into three budgets. Price tags drop in as each range starts and product B-roll matches every piece she names.'
-    },
-    {
-      id: 'yuwaz', group: 'reel', cat: 'creator', format: 'tall', duration: '0:53',
+    // ---- hero ----
+    { id: 'aakriti', format: 'tall', duration: '5:15', badge: 'Featured',
+      client: 'Grande Developers · Aakriti Colony', title: 'A 5-minute luxury house tour',
+      role: 'Edit · Montage · Crop reveals · Colour · Music' },
+
+    // ---- best + recent ----
+    { id: 'ace1', format: 'tall', duration: '1:16',
+      client: 'Ace Banquet · Kathmandu', title: 'A banquet trailer, cut like a film',
+      role: 'Edit · Captions · Colour · Music & sound' },
+    { id: 'mgj1', format: 'tall', duration: '0:37',
+      client: 'President Sekuwa · Maharajgunj', title: 'Food, drinks and a reason to visit',
+      role: 'Edit · Food B-roll · Captions · Sound' },
+    { id: 'kinam31', format: 'tall', duration: '0:47',
+      client: 'Himashree Jewellers · Lalitpur', title: 'A new gold shop, explained in 45 seconds',
+      role: 'Edit · Full-page motion graphics · Captions' },
+    { id: 'pres2-7', format: 'tall', duration: '1:09',
+      client: 'President Group', title: 'Building a resort in the hills',
+      role: 'Edit · Map & progress graphics · Captions' },
+    { id: 'treebones', format: 'tall', duration: '0:28',
+      client: 'Treebones Resort', title: 'Event hall montage',
+      role: 'Montage · Transitions · Music' },
+    { id: 'ace3', format: 'tall', duration: '0:47',
+      client: 'Ace Banquet · Kathmandu', title: 'Three halls, 2,000 guests',
+      role: 'Edit · Info cards · Captions · Colour' },
+    { id: 'kinam33', format: 'tall', duration: '0:38',
+      client: 'Himashree Jewellers · Lalitpur', title: 'Why gold is worn where it is',
+      role: 'Edit · Motion graphics · Product B-roll' },
+    { id: 'kinam32', format: 'tall', duration: '0:52',
+      client: 'Himashree Jewellers · Lalitpur', title: 'The story behind the shop',
+      role: 'Edit · Motion graphics · Captions' },
+    { id: 'pres2-5', format: 'tall', duration: '1:19',
+      client: 'President Group', title: 'From one restaurant to a business group',
+      role: 'Edit · Info graphics · Captions' },
+    { id: 'ace2', format: 'tall', duration: '1:04',
+      client: 'Ace Banquet · Kathmandu', title: 'Book your special day',
+      role: 'Edit · Captions · Colour' },
+    { id: 'mgj2', format: 'tall', duration: '0:42',
+      client: 'President Sekuwa · Maharajgunj', title: 'A package for every celebration',
+      role: 'Edit · Captions · B-roll' },
+
+    { id: 'abhira1', format: 'tall', duration: '0:53',
+      client: 'Abhira Beauty Studio · Kathmandu', title: 'Meet the founder',
+      role: 'Edit · Brand graphics · Captions · Colour' },
+    { id: 'kinam39', format: 'tall', duration: '0:40',
+      client: 'Himashree Jewellers · Lalitpur', title: 'Gold pieces, priced on screen',
+      role: 'Edit · Product cards · Motion graphics' },
+    { id: 'abhira2', format: 'tall', duration: '1:06',
+      client: 'Abhira Beauty Studio · Kathmandu', title: 'Beauty classes, online and abroad',
+      role: 'Edit · Course cards · Captions' },
+    { id: 'elvia1', format: 'tall', duration: '0:26',
+      client: 'Elvia Care · Kathmandu', title: 'A skincare pharmacy opening',
+      role: 'Edit · Product cards · Captions' },
+    { id: 'kinam37', format: 'tall', duration: '0:46',
+      client: 'Himashree Jewellers · Lalitpur', title: 'Four things to check when selling old gold',
+      role: 'Edit · Step-by-step graphics · Captions' },
+    // ---- earlier work ----
+    { id: 'no-skip-show', format: 'wide', duration: '0:59',
+      client: 'The No Skip Show · USA', title: 'Band interview, backstage (first minute)',
+      role: 'Edit · Captions · Lower thirds · Sound' },
+    { id: 'mudwhale-short', format: 'tall', duration: '1:03',
+      client: 'The No Skip Show · USA', title: 'A short cut from the interview',
+      role: 'Short from long-form · Reframe · Captions' },
+    { id: 'asj-part3', format: 'tall', duration: '1:12',
+      client: 'All Star Jewellery', title: 'Is your jeweller cheating you?',
+      role: 'Edit · Motion graphics · Captions · Sound' },
+    { id: 'seenmatic-wedding', format: 'tall', duration: '0:40',
+      client: 'All Star Jewellery', title: 'The full wedding set',
+      role: 'Edit · Price cards · Colour' },
+    { id: 'asj-tihar', format: 'tall', duration: '1:02',
+      client: 'All Star Jewellery', title: 'Tihar gifts for every budget',
+      role: 'Edit · Budget cards · Captions' },
+    { id: 'asj-part1', format: 'tall', duration: '0:43',
+      client: 'All Star Jewellery', title: 'Are jewellery shops thieves?',
+      role: 'Edit · Comment graphics · Captions' },
+    { id: 'yuwaz', format: 'tall', duration: '0:53',
       client: 'Yuwaz', title: 'Three problems every business in Nepal hits',
-      role: 'Edit · Explainer graphics · Captions',
-      summary: 'A fast talking-head explainer. Supplier chains, warning icons and stock cards build on screen as he speaks, so the idea lands even with the sound off.'
-    },
-    {
-      id: 'vibes', group: 'reel', cat: 'brand', format: 'tall', duration: '0:45',
-      client: 'Vibes Advisory Solution', title: 'Three languages, limited seats',
-      role: 'Edit · Info cards · Captions · B-roll',
-      summary: 'An admissions ad for a language institute in Butwal: two presenters, on-brand navy and orange cards, flag B-roll for each language and a clear call-to-book ending.'
-    },
-    {
-      id: 'asj-part1', group: 'reel', cat: 'brand', format: 'tall', duration: '0:43',
-      client: 'All Star Jewellery · Seenmatic', title: '“Are jewellery shops thieves?”',
-      role: 'Edit · Captions · Comment graphics · End card',
-      summary: 'Part 1 of the series. Real viewer comments pop up around the owner as he answers them, then a profile card sends people to the rest of the series.'
-    },
-    {
-      id: 'mudwhale-short', group: 'reel', cat: 'interview', format: 'tall', duration: '1:03',
-      client: 'The No Skip Show · USA', title: 'Music that makes your ears bleed',
-      role: 'Short from long-form · Reframe · Captions',
-      summary: 'A vertical short cut from the Mud Whale episode: hook in the first three seconds, reframed for every speaker, and a song outro with the band card.'
-    },
-    {
-      id: 'seenmatic-wedding', group: 'reel', cat: 'brand', format: 'tall', duration: '0:40',
-      client: 'All Star Jewellery · Seenmatic', title: 'The full wedding set',
-      role: 'Edit · Price cards · Captions · Advanced colour',
-      summary: 'A bridal-set walkthrough. Every piece gets a glass card with its weight and a running total adds up the set. A fuller grade makes the gold glow against the red velvet.'
-    },
-    {
-      id: 'president-tihar', group: 'reel', cat: 'brand', format: 'tall', duration: '0:27',
-      client: 'President Group', title: 'A Tihar greeting',
-      role: 'Edit · B-roll · Captions',
-      summary: 'A warm festival greeting from the restaurant: diyo and firework B-roll between the lines, the venue lit up for Tihar, captions timed to her voice.'
-    },
-    {
-      id: 'esh-ad', group: 'reel', cat: 'brand', format: 'tall', duration: '0:35',
+      role: 'Edit · Explainer graphics · Captions' },
+    { id: 'vibes', format: 'tall', duration: '0:45',
+      client: 'Vibes Advisory · Butwal', title: 'Three languages, limited seats',
+      role: 'Edit · Info cards · B-roll' },
+    { id: 'esh-ad', format: 'tall', duration: '0:35',
       client: 'Expert Service Hub · Nepal', title: 'Dream events in Nepal',
-      role: 'Edit · B-roll · Captions · Service cards',
-      summary: 'An ad for a destination-event company: presenter to camera, Himalaya and heritage B-roll, a stacked list of their services and an end card with every way to reach them.'
-    },
-    {
-      id: 'rodhi-winter', group: 'reel', cat: 'brand', format: 'tall', duration: '0:37',
-      client: 'Rodhi Sources', title: 'Winter stock from China',
-      role: 'Edit · Captions · Glass cards · CTA · 4K',
-      summary: 'A brand reel for a China-to-Nepal import agent: on-brand keyword captions, frosted product cards, cargo B-roll and the client’s signature CTA wipe, delivered in 4K.'
-    },
-    {
-      id: 'asj-part2', group: 'reel', cat: 'brand', format: 'tall', duration: '1:07',
-      client: 'All Star Jewellery · Seenmatic', title: 'Why gold costs more in Nepal',
-      role: 'Edit · Captions · Graphics',
-      summary: 'Part 2 of the series compares buying gold in Nepal and abroad, with a balance graphic and stacked keyword captions that keep a long explanation easy to follow.'
-    },
-    {
-      id: 'seenmatic-bill', group: 'reel', cat: 'brand', format: 'tall', duration: '0:38',
-      client: 'All Star Jewellery · Seenmatic', title: 'The ex-boyfriend’s bill',
-      role: 'Edit · Captions · Graphics · Colour',
-      summary: 'The owner tells a true customer story straight to camera. Calm cuts, keyword captions and animated bill cards keep it watchable all the way to the comment prompt.'
-    },
-    {
-      id: 'rodhi-tika', group: 'reel', cat: 'brand', format: 'tall', duration: '1:09',
-      client: 'Rodhi Sources', title: 'A Dashain tika blessing',
-      role: 'Edit · B-roll · Captions · Transitions',
-      summary: 'A Vijaya Dashami greeting on the client’s festival template, with B-roll matched to every line of the blessing and soft diyo-flame transitions.'
-    },
-    {
-      id: 'seenmatic-dashain', group: 'reel', cat: 'brand', format: 'tall', duration: '0:26',
-      client: 'All Star Jewellery · Seenmatic', title: 'Dashain gift ideas',
-      role: 'Edit · Product cards · Colour',
-      summary: 'Each piece gets its own title card placed next to the product, never on it, so the jewellery stays the hero.'
-    },
-    {
-      id: 'cpa-firm', group: 'reel', cat: 'personal', format: 'tall', duration: '0:37',
-      client: 'Spec edit', title: 'Everything at one firm',
-      role: 'Edit · Motion graphics · Animated captions',
-      summary: 'A talking-head ad for an accounting firm, rebuilt with animated service lists, org-chart graphics and word-by-word captions.'
-    },
-    {
-      id: 'clay-startup', group: 'reel', cat: 'personal', format: 'tall', duration: '0:48',
-      client: 'Spec edit', title: 'Soul of the soil',
-      role: 'Edit · Product graphics · Story',
-      summary: 'A founder story for a clay-products startup: workshop footage, numbered product cards and an animated breakdown.'
-    },
-    {
-      id: 'supra', group: 'film', cat: 'personal', format: 'wide', duration: '0:15',
-      client: 'Personal', title: 'Bare minimum',
-      role: 'Edit · Rhythm · Grade',
-      summary: 'A short, moody car piece cut to the music, built from slow reveals and light falling across the body.'
-    },
-    {
-      id: 'drift-sfx', group: 'film', cat: 'personal', format: 'wide', duration: '0:11', sound: true,
-      client: 'Sound design', title: 'Drift-X',
-      role: 'Sound design · Mix',
-      summary: 'A sound-first piece: engine, tyre and wind layers built to picture. Best with headphones.'
-    },
-    {
-      id: 'motion-explainer', group: 'film', cat: 'personal', format: 'wide', duration: '0:36',
-      client: 'Personal', title: 'One workout',
-      role: 'Motion graphics · Edit',
-      summary: 'An illustrated motivational explainer, animated from stills with kinetic type and simple shape graphics.'
-    }
+      role: 'Edit · B-roll · Service cards' },
+    { id: 'president-tihar', format: 'tall', duration: '0:27',
+      client: 'President Group', title: 'A Tihar greeting',
+      role: 'Edit · B-roll · Captions' }
   ]
 };
