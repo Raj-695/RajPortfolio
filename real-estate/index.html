@@ -21,7 +21,7 @@ nav{border-bottom:1px solid var(--line);background:rgba(250,250,247,.9);position
 nav .wrap{display:flex;align-items:center;height:64px;gap:16px}
 nav b{font-size:17px}nav span{color:var(--muted);font-size:15px}nav a.btn{margin-left:auto;height:38px;padding:0 18px;font-size:14px}
 .hero{padding:72px 0 48px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero h1{font-size:clamp(36px,5vw,58px);margin:14px 0 20px}
+.hero h1{font-size:clamp(44px,6.2vw,76px);margin:14px 0 20px}
 .lead{font-size:19px;color:var(--muted);max-width:560px;margin-bottom:28px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
 .facts{display:flex;gap:32px;margin-top:36px;flex-wrap:wrap}
@@ -31,20 +31,20 @@ nav b{font-size:17px}nav span{color:var(--muted);font-size:15px}nav a.btn{margin
 .hero .player{max-width:360px;margin-left:auto}
 .cap{margin-top:12px;font-size:14px;color:var(--muted)}.cap b{color:var(--ink);display:block;font-size:16px}
 section{padding:56px 0;border-top:1px solid var(--line)}
-section h2{font-size:clamp(28px,3.4vw,38px);margin:10px 0 12px}
+section h2{font-size:clamp(34px,4.4vw,52px);margin:0 0 32px}
 section .sub{color:var(--muted);max-width:640px;margin-bottom:34px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .card .player{max-width:none}
-.card h3{font-size:18px;margin-top:14px}
-.card .client{font-size:14px;color:var(--muted)}
+.card h3{font-size:24px;margin-top:14px}
+.card .client{font-size:14px;color:var(--muted);margin-top:4px}
 .card p{font-size:15px;color:var(--muted);margin-top:6px}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tags span{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--soft);color:#3c3c38}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .skill{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
 .skill h3{font-size:18px;margin-bottom:8px}.skill p{font-size:15px;color:var(--muted)}
-.kw{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px}
-.kw span{font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:#fff}
+.kw{display:flex;flex-wrap:wrap;gap:10px}
+.kw span{font-size:16px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;counter-reset:s}
 .steps div{counter-increment:s}.steps div::before{content:"0" counter(s);display:block;font-weight:700;color:var(--accent);margin-bottom:8px}
 .steps h3{font-size:17px;margin-bottom:6px}.steps p{font-size:15px;color:var(--muted)}
@@ -61,14 +61,9 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(
 <header class="wrap hero">
   <div>
     <div class="label">Real estate &amp; property video editing</div>
-    <h1>Property videos that make people want to walk in.</h1>
-    <p class="lead">I edit house tours, listing reels, venue trailers and cinematic B-roll montages for developers, agents and hospitality brands. Smooth walkthrough flow, clean colour, music-timed cuts, ready for Reels, TikTok, Shorts and YouTube.</p>
+    <h1>Property videos that sell.</h1>
+    <p class="lead">House tours, listing reels and property montages.</p>
     <div class="cta"><a class="btn btn-dark" href="#work">Watch the work</a><a class="btn btn-line" href="mailto:rraj68711@gmail.com">Email me</a></div>
-    <div class="facts">
-      <div><strong>7</strong>property &amp; venue edits below</div>
-      <div><strong>9:16 + 16:9</strong>social and YouTube</div>
-      <div><strong>24-48 h</strong>first draft turnaround</div>
-    </div>
   </div>
   <div>
     <div class="player"><video controls playsinline preload="metadata" poster="../assets/posters/aakriti.jpg" src="../assets/video/aakriti.mp4"></video></div>
@@ -77,74 +72,38 @@ footer{border-top:1px solid var(--line);padding:24px 0;font-size:14px;color:var(
 </header>
 
 <section id="work"><div class="wrap">
-  <div class="label">Selected work</div>
-  <h2>House tours, venue trailers and property montages</h2>
-  <p class="sub">Every video here was edited from raw client footage: gimbal walkthroughs, drone shots, interiors and presenter A-roll. Press play to watch in place.</p>
+    <h2>Selected work</h2>
   <div class="grid">
     <article class="card"><div class="player"><video controls playsinline preload="none" poster="assets/posters/aakriti2.jpg" src="assets/video/aakriti2.mp4"></video></div>
-      <div class="client">Grande Developers · Aakriti Colony</div><h3>House tour montage with speed ramps</h3>
-      <p>Room-to-room flow with velocity ramps that carry the camera move from one space into the next.</p>
-      <div class="tags"><span>Speed ramps</span><span>Match cuts</span><span>Beat sync</span><span>Colour</span></div></article>
+      <h3>Speed-ramp house tour</h3><div class="client">Grande Developers · Aakriti Colony</div></article>
 
     <article class="card"><div class="player"><video controls playsinline preload="none" poster="../assets/posters/ace1.jpg" src="../assets/video/ace1.mp4"></video></div>
-      <div class="client">Ace Banquet · Kathmandu</div><h3>Venue trailer, cut like a film</h3>
-      <p>Wide gimbal walkthroughs and drone shots of the halls, with the presenter inside the space.</p>
-      <div class="tags"><span>Cinematic trailer</span><span>Drone</span><span>Colour grade</span><span>Sound design</span></div></article>
+      <h3>Cinematic venue trailer</h3><div class="client">Ace Banquet · Kathmandu</div></article>
 
     <article class="card"><div class="player"><video controls playsinline preload="none" poster="assets/posters/ace4.jpg" src="assets/video/ace4.mp4"></video></div>
-      <div class="client">Ace Banquet · Kathmandu</div><h3>Aesthetic venue montage</h3>
-      <p>Decor and interior details cut to music, matched shot by shot to the client's reference.</p>
-      <div class="tags"><span>Interior B-roll</span><span>Split screens</span><span>Shot matching</span></div></article>
+      <h3>Interior montage</h3><div class="client">Ace Banquet · Kathmandu</div></article>
 
     <article class="card"><div class="player"><video controls playsinline preload="none" poster="../assets/posters/ace2.jpg" src="../assets/video/ace2.mp4"></video></div>
-      <div class="client">Ace Banquet · Kathmandu</div><h3>Book your special day</h3>
-      <p>Presenter-led venue promo covered with hall, decor and food B-roll that shows every line.</p>
-      <div class="tags"><span>Promo reel</span><span>B-roll coverage</span><span>Captions</span></div></article>
+      <h3>Venue promo</h3><div class="client">Ace Banquet · Kathmandu</div></article>
 
     <article class="card"><div class="player"><video controls playsinline preload="none" poster="assets/posters/bnk-montage.jpg" src="assets/video/bnk-montage.mp4"></video></div>
-      <div class="client">President Group · Budhanilkantha</div><h3>B-roll transition montage</h3>
-      <p>The property and its spaces linked through zoom-throughs and whip transitions on the beat.</p>
-      <div class="tags"><span>Transitions</span><span>Beat cutting</span><span>Music edit</span></div></article>
+      <h3>Transition montage</h3><div class="client">President Group · Budhanilkantha</div></article>
 
     <article class="card"><div class="player"><video controls playsinline preload="none" poster="assets/posters/bnk1.jpg" src="assets/video/bnk1.mp4"></video></div>
-      <div class="client">President Group · Budhanilkantha</div><h3>Venue walkthrough montage</h3>
-      <p>Short spoken points broken up by music-led B-roll bursts, with the music ducked under the voice.</p>
-      <div class="tags"><span>Montage</span><span>Voice + music mix</span><span>Pacing</span></div></article>
+      <h3>Walkthrough montage</h3><div class="client">President Group · Budhanilkantha</div></article>
   </div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="label">What I do</div>
-  <h2>Real estate editing skills</h2>
-  <p class="sub">The parts of a property video that decide whether someone keeps watching or scrolls past.</p>
-  <div class="skills">
-    <div class="skill"><h3>Walkthrough flow</h3><p>Shots ordered the way a buyer would walk the home: arrival, living spaces, rooms, views. Cuts land on matching motion so the tour feels like one continuous move.</p></div>
-    <div class="skill"><h3>Speed ramps &amp; transitions</h3><p>Eased velocity ramps, zoom-throughs, whip and match cuts that connect rooms. Used with restraint, never flashy presets.</p></div>
-    <div class="skill"><h3>Colour grading</h3><p>LOG and flat footage graded to clean, true-to-life interiors: correct whites, natural daylight, windows that don't blow out, drone shots matched to ground shots.</p></div>
-    <div class="skill"><h3>Hook &amp; pacing</h3><p>The best shot or the price in the first 3 seconds, a visual change every few seconds, and an ending that sends people to call or book.</p></div>
-    <div class="skill"><h3>Music &amp; sound</h3><p>Music cut to the beat, ducked cleanly under voice-overs, subtle whooshes and room ambience so the space feels real.</p></div>
-    <div class="skill"><h3>Text &amp; formats</h3><p>Property details, price and location cards, captions and agent branding, kept inside platform safe zones. Delivered in 9:16, 16:9 and 1:1.</p></div>
-  </div>
+  <h2>Skills</h2>
   <div class="kw">
-    <span>Property walkthrough videos</span><span>House tour editing</span><span>Listing reels</span><span>Luxury real estate</span><span>Drone / aerial footage</span><span>Cinematic B-roll</span><span>Speed ramping</span><span>Stabilisation</span><span>Colour correction &amp; grading</span><span>Instagram Reels · TikTok · YouTube Shorts</span><span>Agent &amp; developer branding</span><span>Venue &amp; hospitality promos</span><span>DaVinci Resolve</span><span>Premiere Pro</span><span>After Effects</span><span>Fast turnaround</span>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="label">How I work</div>
-  <h2>Simple process, quick revisions</h2>
-  <p class="sub">You send the footage and any reference you like. I handle the rest.</p>
-  <div class="steps">
-    <div><h3>Brief</h3><p>Footage link, the property's key selling points, and a reference video if you have one.</p></div>
-    <div><h3>First draft</h3><p>Usually within 24-48 hours, cut, graded and with music.</p></div>
-    <div><h3>Revisions</h3><p>Timestamped notes are applied exactly, without undoing what you already approved.</p></div>
-    <div><h3>Delivery</h3><p>High-bitrate files for every platform you post on, plus the project if you want it.</p></div>
+    <span>Property walkthrough videos</span><span>House tour editing</span><span>Listing reels</span><span>Luxury real estate</span><span>Drone / aerial footage</span><span>Cinematic B-roll</span><span>Speed ramping</span><span>Colour correction &amp; grading</span><span>Instagram Reels · TikTok · YouTube Shorts</span><span>DaVinci Resolve</span><span>Premiere Pro</span><span>After Effects</span>
   </div>
 </div></section>
 
 <section class="contact"><div class="wrap">
   <h2>Have a property to show?</h2>
-  <p class="sub">Send me one listing's footage and I'll show you what it can look like.</p>
+  
   <div class="cta"><a class="btn btn-dark" href="mailto:rraj68711@gmail.com">rraj68711@gmail.com</a><a class="btn btn-line" href="https://wa.me/9779762026802">WhatsApp</a></div>
 </div></section>
 
