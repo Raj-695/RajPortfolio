@@ -16,8 +16,8 @@ window.PORTFOLIO = {
   clients: ['Ace Banquet', 'President Group', 'Himashree Jewellers', 'Grande Developers', 'Treebones Resort', 'Yes Sir Vehicle Rental', 'Elvia Care', 'Abhira Beauty Studio', 'All Star Jewellery', 'The No Skip Show', 'Expert Service Hub', 'Vibes Advisory'],
 
   hero: 'aakriti',
-  best: ['ace1', 'abhira1', 'mgj1', 'kinam39', 'kinam31', 'pres2-7', 'treebones', 'ace3'],
-  recent: ['abhira2', 'elvia1', 'kinam37', 'kinam33', 'kinam32', 'pres2-5', 'ace2', 'mgj2'],
+  best: ['ace1', 'ace2', 'mgj1', 'kinam39', 'kinam31', 'pres2-7', 'treebones', 'ace3'],
+  recent: ['abhira2', 'elvia1', 'kinam37', 'kinam33', 'kinam32', 'pres2-5', 'abhira1', 'mgj2'],
   earlier: ['no-skip-show', 'mudwhale-short', 'asj-part3', 'seenmatic-wedding', 'asj-tihar', 'asj-part1', 'yuwaz', 'vibes', 'esh-ad', 'president-tihar'],
 
   projects: [
